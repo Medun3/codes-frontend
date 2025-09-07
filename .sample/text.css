@@ -1,0 +1,26 @@
+#box{
+    position: relative;
+    background-color: rgb(46, 164, 121);
+    width :400px;
+    height: 300px;
+    border: 3px solid red;
+    margin-left: 200px;
+    margin-top: 100px;
+    
+    
+}
+p{
+       font-size: 20px;
+       background-color: blanchedalmond;
+       border: 2px solid black;
+       
+}
+
+button{
+    margin-left: 60px;
+    border-radius: 5px;
+    height: 30px;
+    width: 70px;
+    background-color: aqua;
+}
+

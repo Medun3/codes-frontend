@@ -1,0 +1,24 @@
+body {
+    font-family: sans-serif;
+   
+}
+
+.icon{
+    width: 8px;
+    height: 8px;
+    display: inline-block ;
+    border-right:2px solid black ;
+    border-bottom: 2px solid black;
+    transform: rotate(45deg) translateY(-2px);
+
+}
+.icon-reverse{
+    transform: rotate(-135deg) translateY(2px);
+}
+
+.heading:hover{
+    background-color:#bcbcbc;
+}
+
+
+

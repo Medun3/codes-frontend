@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    .container{
+        width: 50%;
+        background-color: bisque;
+       justify-content: center;
+       padding: 30px;
+    
+    }
+    #box{
+        display: flex;
+        flex-direction: column; 
+    }
+    button{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    }
+    #output{
+        background-color: black;
+        color: azure;
+        padding: 20px;
+        margin: 10px;
+       
+    }
+</style>
+<body>
+    <div class="container">
+        <div id="box">
+            <label for="name">Name :</label>
+            <input type="text" id="name"  placeholder="enter the your name">
+            <label for="age">Age :</label>
+            <input type="text" id="age" placeholder="enter the your age">
+            
+        </div>
+        <button onclick="displayInfo()">submit</button>
+        <div id="output"></div>
+    </div>
+    <script>
+        function displayInfo() {
+            const name = document.getElementById("name").value;
+            const age = document.getElementById("age").value;
+
+            if (name && age) {
+                document.getElementById("output").innerHTML = `Name: ${name}, Age: ${age}`;
+            } else {
+                document.getElementById("output").innerHTML = "Please fill out both fields.";
+            }
+        }
+    </script>
+</body>
+</html>

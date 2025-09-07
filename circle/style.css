@@ -1,0 +1,95 @@
+body{
+    background-color: rgb(12, 2, 2);
+    
+ }
+ .box1{
+     position: relative ;
+     left: 600px;
+     top: 180px;
+     width: 250px;
+     height: 250px;
+     /* margin-top: auto; */
+     border-radius: 50%;
+     background-color: red;
+ 
+ }
+ .box2{
+     position:absolute ; 
+     top:25px;
+     right: 25px;
+     left: 25px;
+     width: 200px;
+     height: 200px;
+     border-radius: 50%;
+     background-color:yellow;    
+    }
+ .box3{
+     position: relative;
+     top:15px;
+     left: 15px;
+     /* right: 10px; */
+     width: 170px;
+     height: 170px;
+     border-radius: 50%;
+     background-color:green;
+ 
+ }
+ .box4{
+     position: relative;
+     top:15px;
+     left: 15px;
+     right: 40px;
+     width: 140px;
+     height: 140px;
+     border-radius: 50%;
+     background-color:aqua
+ }
+ .box5{
+     position: relative;
+     top:12.5px;
+     left: 14px;
+     width: 110px;
+     height: 110px;
+     border-radius: 50%;
+     background-color:darkblue    
+ }
+ .box6{
+     position: relative;
+     top:15px;
+     left: 15px;
+     width: 80px;
+     height: 80px;
+     border-radius: 50%;
+     background-color:darkmagenta;
+ 
+ }
+ .box7{
+    position: relative;
+    top:15px;
+    left: 15px;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color:rgb(24, 2, 3);
+
+}
+.box8{
+    position: relative;
+    top:10px;
+    left: 10px;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background-color:rgb(240, 155, 8);
+
+}
+.box9{
+    position: relative;
+    top:5px;
+    left: 5px;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background-color:rgb(117, 42, 43);
+
+}

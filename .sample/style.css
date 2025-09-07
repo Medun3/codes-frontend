@@ -1,0 +1,35 @@
+#box
+{
+    position: absolute;
+    background-color:yellowgreen;
+    width: 400px;
+    height: 200px;
+    border: 100px;
+    
+
+}
+
+h1{
+    margin-left: 70px;
+}
+
+#p1{
+    margin-left: 70px;
+}
+
+input{
+    margin-left: 90px;
+}
+
+#result{
+    position: absolute;
+    margin-left: 100px;
+}
+#score{
+    position: absolute;
+    margin-top: 20px;
+    margin-left: 100px;
+}
+.move{
+    margin-top: 10px;
+}

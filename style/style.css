@@ -1,0 +1,26 @@
+body {
+    background-color: aquamarine;
+    border: 5px solid rgb(123, 65, 65)
+}
+h1 {
+    text-align: center;
+    color: brown;
+}
+h2 {
+    text-align: center;
+    background-color: green;
+    border:3px solid ;
+}
+em{
+    color: rgb(53, 53, 129);
+}
+p{
+    text-align:justify ;
+}
+.box{
+    width: 120px;
+    height: 50px;
+    background-color: black;
+    //border:10PX dashed blue;
+    padding-left: 1390px;
+}

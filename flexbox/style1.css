@@ -1,0 +1,53 @@
+.course{
+   display: flex;
+   align-items: center;   
+   justify-content: center;
+}
+
+#wrapper{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px 10px;
+}
+
+#java{
+    
+    height: 50px;
+    width: 60%;
+    background-color:skyblue;
+    align-self: center;
+}
+
+
+#Python{
+
+    height:75px;
+    width: 30%;
+    background-color:rgb(186, 255, 47);
+    margin-left: auto;
+    
+}
+#FullStackDevelopment{
+    
+    height: 50px;
+    width: 75%;
+    background-color:rgb(135, 11, 229);
+    margin: auto;
+    margin-bottom: 15px;
+}
+
+#UIUX{
+    
+    height: 40px;
+    width: 40%;
+    margin-right: 10px;
+    background-color: red;
+    align-self: flex-end;
+}
+#DataScience{
+    height: 50px;
+    flex-grow: 1;
+    background-color: rgb(51, 0, 255);
+    align-self: flex-end;
+    justify-content: center;
+}

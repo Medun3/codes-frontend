@@ -1,0 +1,41 @@
+
+  
+body{
+    background-color: brown;
+    /* font-family: sans-serif; */
+}
+
+.icon{
+    width: 8px;
+    height: 8px;
+    display: inline-block ;
+    border-right:2px solid black ;
+    border-bottom: 2px solid black;
+    transform: rotate(45deg) translateY(-2px);
+}
+.icon-reverse{
+    transform: rotate(-135deg) translateY(2px);
+}
+
+.heading:hover{
+    background-color: rgba(227, 234, 239, 0.913);
+}
+
+
+#wrapper{
+    position: relative;
+    background-color: rgba(15, 213, 213, 0.685);
+    border: solid black 2px;
+    height: 300px;
+    width: 400px;
+    left: 200px;
+    top: 50px;
+}
+
+.heading{
+    background-color: antiquewhite;
+    height: 25px;
+    font-size: medium;
+    /* border: solid black 2px; */
+    /* margin: 2px; */
+}

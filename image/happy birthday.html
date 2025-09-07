@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Birthday Animation</title>
+  <style>
+    body {
+      margin: 0;
+      background: #f9d9f9;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      overflow: hidden;
+      font-family: Arial, sans-serif;
+    }
+
+    .container {
+      position: relative;
+      text-align: center;
+    }
+
+    #message {
+      font-size: 3em;
+      font-weight: bold;
+      color: #ff6f61;
+      opacity: 1;
+      transition: opacity 2s ease-in-out;
+    }
+
+    #name {
+      font-size: 2em;
+      font-weight: bold;
+      color: #6f42c1;
+      opacity: 0;
+      transition: opacity 2s ease-in-out;
+    }
+
+    .balloon {
+      position: absolute;
+      bottom: 0;
+      width: 50px;
+      height: 70px;
+      background: radial-gradient(circle, #ff6f61, #ff3d3d);
+      border-radius: 50% 50% 45% 45%;
+      animation: rise 4s ease-in-out forwards;
+    }
+
+    @keyframes rise {
+      0% {
+        bottom: 0;
+        opacity: 1;
+      }
+      100% {
+        bottom: 100%;
+        opacity: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div id="message">🎉 Happy Birthday! 🎉</div>
+    <div id="name">Medunraj</div>
+    <div class="balloon"></div>
+  </div>
+
+  <script>
+    const message = document.getElementById("message");
+    const name = document.getElementById("name");
+
+    // Animation sequence
+    setTimeout(() => {
+      message.style.opacity = "0"; // Fade out message
+    }, 2000);
+
+    setTimeout(() => {
+      name.style.opacity = "1"; // Fade in name
+    }, 4000);
+  </script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+#box 
+{
+    background-color: aquamarine;
+    width: 500px;
+    height: 200px;
+    border: solid 3px black;
+}
+button{
+    margin-top: 50px;
+    margin-left: 10px;
+}
+#output{
+    text-align: center;
+    margin-top: 40px;
+}

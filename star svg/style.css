@@ -1,0 +1,27 @@
+#rating{
+    border: 2px solid black;
+    height: 120px;
+    width: 300px;
+    background-color: aquamarine;
+}
+
+h2{
+    margin-left: 75px;
+}
+
+#star1{
+    margin-left: 80px;
+    border-radius: 200px;
+}
+#star2{
+    border-radius: 200px;
+}
+#star3{
+    border-radius: 200px;
+}
+#star4{
+    border-radius: 200px;
+}
+#star5{
+    border-radius: 200px;
+}

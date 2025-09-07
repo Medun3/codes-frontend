@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel ="stylesheet" href="style.css" >
+    <title>DOM Manipultion</title>
+</head>
+<body>
+    <div id = "box">
+        <h1>DOM Manipultion</h1>
+        <p1 id ="p1">GUESS THE NUMBER FROM  1 to 10</p1>
+        <input id ="input" class="move">
+        <button class="move" onclick = "check()">check</button><br><br>
+        <p2 id = "result"> YOU ARE RIGHT | WRONG</p2>
+        <p3 id = "score">score:10</p3>
+
+    <script>
+
+        var input = document.getElementById("input")
+        var result= document.getElementById("result")
+        var score = document.getElementById("score")
+        var randomNumber= Math.floor(Math.random()*10+1)
+    
+
+        var totalscore =10
+        function check()
+        {
+            var enteredNumber =input.value;    
+            console.log(randomNumber)
+
+
+            if (randomNumber==enteredNumber)
+            {
+                console.log("right")
+                result.textContent="right"
+                alert("you are won") 
+            }
+
+            else
+            {
+                console.log("wrong")
+                totalscore =totalscore-1
+                score.textContent="score:"+totalscore
+                result.textContent="wrong" 
+            }
+        }
+
+    </script>
+    
+    </div>
+</body>
+</html>

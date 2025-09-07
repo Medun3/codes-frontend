@@ -1,0 +1,28 @@
+#wrapper{
+    display: flex;
+    height: 90vh;
+    border: 2px solid black;
+    /* justify-content: center; */
+    justify-content: space-between;
+    justify-content: space-evenly;
+    /* justify-content: flex-end; */
+    /* justify-content: flex-start; */
+    /* align-items: center; */
+    /* align-items: flex-end; */
+    /* align-self:flex-end; */
+    /* flex-direction: column-reverse; */
+    /* flex-wrap:wrap-reverse; */
+    
+}
+#red{
+    height: 75px;
+    background-color: red;  
+}
+#green{
+    height: 125px;
+    background-color: green;
+}
+#blue{
+    height: 100px;
+    background-color: blue;
+}

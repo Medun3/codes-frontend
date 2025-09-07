@@ -1,0 +1,170 @@
+body{
+    /* background-color: black; */
+}
+
+#content {
+    position: relative;
+    left: 10%;
+    top: 50px;
+}
+
+#box1 {
+    background-color: rgb(44, 46, 69);
+    width: 80%;
+    height: 380px;
+}
+
+#box2 {
+    background-color: whitesmoke;
+    width: 80%;
+    height: 380px;
+    gap: 10px;
+    position: relative;
+    bottom: 20px;
+}
+
+#box3 {
+    background-color: lightgray;
+    width: 100%;
+    height: 350px;
+    gap: 10px;
+    position: relative;
+    top: 130px;
+    display: flex;
+    justify-content: center;
+}
+
+#box4 {
+    width: 100%;
+    height: 350px;
+    gap: 10px;
+    top: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+#blue {
+    background-color: blue;
+    width: 80%;
+    height: 100px;
+    position: relative;
+    top: 60px;
+    display: flex;
+    text-align: left;
+}
+
+#sub-box1 {
+    position: relative;
+    left: 70px;
+    top: 10px;
+}
+
+#sub-box2 {
+    display: flex;
+    justify-content: end;
+    position: relative;
+    bottom: 50px;
+    right: 70px;
+    gap: 10px;
+}
+
+#sub-box3 {
+    text-align: center;
+    top: 20px;
+    position: relative;
+}
+
+.box {
+    width: 150px;
+    height: 150px;
+    border-radius: 20px;
+    border: 3px solid blue;
+}
+
+#boxes {
+    display: flex;
+    gap: 25px;
+    justify-content: center;
+    position: relative;
+    top: 30px;
+
+}
+
+#font1 {
+    position: relative;
+    width: 300px;
+    height: 100px;
+    left: 70px;
+    top: 10px;
+}
+
+#font2 {
+    position: relative;
+    width: 360px;
+    height: 70px;
+    left: 70px;
+    bottom: 30px;
+}
+
+#font3 {
+    position: relative;
+    width: 400px;
+    height: 200px;
+    left: 720px;
+    bottom: 250px;
+    background-color: gray;
+    align-content: center;
+}
+
+button {
+    border-radius: 10px;
+    height: 30px;
+    width: 120px;
+    background-color: blue;
+    border: blue;
+    color: aliceblue;
+    position: relative;
+    bottom: 40px;
+    left: 68px;
+}
+
+#page1 {
+    width: 690px;
+    height: 70px;
+    display: flex;
+    position: absolute;
+    top: 150px;
+    left: 20%;
+    gap: 36px;
+}
+
+#page2 {
+    position: relative;
+    width: 60%;
+    height: 150px;
+    top: 70px;
+}
+
+#page3 {
+    position: relative;
+    bottom: 25px;
+    left: 58%;
+}
+
+#page4 {
+    position: relative;
+    left: 60px;
+    bottom: 20px;
+}
+
+#page5 {
+    position: relative;
+    right: 168px;
+    top: 10px;
+}
+
+.button {
+    position: absolute;
+    border: 2px solid white;
+    left: 80%;
+}

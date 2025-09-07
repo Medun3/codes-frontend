@@ -1,0 +1,40 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+.calculator {
+  width: 300px;
+  margin: 50px auto;
+  border: 2px solid #1e0404;
+  padding: 30px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  background-color: #555050;
+  border-radius: 10px;
+}
+input[type="text"] {
+  width: 80%;
+  padding: 10px;
+  font-size: 24px;
+  text-align: right;
+  margin-bottom: 10px;
+  border-radius: 20px;
+}
+button {
+  width: 50px;
+  padding: 15px;
+  font-size: 18px;
+  margin: 5px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+button.operator {
+  background-color: #FF9800;
+}
+button.equal {
+  background-color: #4CAF50;
+  color: white;
+}
+button.clear {
+  background-color: #f44336;
+  color: white;
+}
